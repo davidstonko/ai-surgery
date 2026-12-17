@@ -6,7 +6,7 @@ description: Claude skills built for academic surgery, free to download and use.
 ---
 # Claude Skills
 
-<p class="lede">Skills I built for Claude to handle recurring academic work, plus a few by others that I use. All free.</p>
+<p class="lede">Skills I built for Claude to handle recurring work, plus a few by others that I use. All free.</p>
 
 <div class="prose" markdown="1">
 
@@ -89,6 +89,12 @@ What it makes:
 **[Download jhbiosketch.zip](https://github.com/davidstonko/jhbiosketch/raw/main/jhbiosketch.zip)** &middot; [Source on GitHub](https://github.com/davidstonko/jhbiosketch)
 
 Install it (steps at the bottom of this page), attach your CV and aims, and type `/jhbiosketch`. It builds on [skill-nih-biosketch](https://github.com/stephenturner/skill-nih-biosketch) by Stephen Turner. Funder rules change, so check the current call before you submit.
+
+## Family CRM and Holiday Cards
+
+Runs your holiday cards from start to finish, in two parts. The first audits your address list: it merges duplicates, checks US addresses and ZIP codes, tracks who still has to confirm, and prints labels, starting with a plain-paper test page. The second creates the card: give it photos and general design ideas, and it designs the card, makes print-ready files, compares places to print, looks for discounts, and sets up the order for you to approve and pay. Your address list and photos are never stored in the skill.
+
+**[Download family-crm.zip](https://github.com/davidstonko/family-crm/releases/latest/download/family-crm.zip)** &middot; [Source on GitHub](https://github.com/davidstonko/family-crm)
 
 ## Skills by others
 
