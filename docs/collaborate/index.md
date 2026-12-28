@@ -24,7 +24,7 @@ I model the vessel centerline and the wire as curves of frames in SE(3). When th
 
 ## What I bring
 
-I am a vascular surgeon. I bring the clinical problem, the surgical judgment about which errors matter, and a working MATLAB implementation of the mechanics.
+I am a vascular surgery fellow. I bring the clinical problem, the surgical judgment about which errors matter, and a working MATLAB implementation of the mechanics.
 
 ## Read more
 

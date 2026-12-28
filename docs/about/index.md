@@ -2,12 +2,12 @@
 layout: default
 title: About Me
 nav: about
-description: David P. Stonko, MD, MS, vascular surgeon and applied mathematician at Johns Hopkins working across the clinical AI stack, from the mathematics of learning to deployment.
-head_title: "About David Stonko, MD, MS | Vascular Surgeon, Clinical AI and Applied Mathematics"
+description: David P. Stonko, MD, MS, vascular surgery fellow and applied mathematician at Johns Hopkins working across the clinical AI stack, from the mathematics of learning to deployment.
+head_title: "About David Stonko, MD, MS | Vascular Surgery Fellow, Clinical AI and Applied Mathematics"
 ---
 # About Me
 
-<p class="lede">Vascular surgeon &middot; Clinical AI and machine learning &middot; Applied mathematician</p>
+<p class="lede">Vascular surgery fellow &middot; Clinical AI and machine learning &middot; Applied mathematician</p>
 
 <p class="btns">
   <a class="btn" href="{{ '/assets/Stonko_CV.pdf' | relative_url }}">CV (PDF)</a>
@@ -18,7 +18,7 @@ head_title: "About David Stonko, MD, MS | Vascular Surgeon, Clinical AI and Appl
 
 <div class="prose" markdown="1">
 
-I'm a vascular surgeon and applied mathematician. I work across the AI stack, from the mathematics of learning to deployment at the bedside, and I have built clinical machine learning models since 2011.
+I'm a vascular surgery fellow and applied mathematician. I work across the AI stack, from the mathematics of learning to deployment at the bedside, and I have built clinical machine learning models since 2011.
 
 At Johns Hopkins I'm a clinical fellow in Vascular Surgery and Endovascular Therapy. I advise the Department of Surgery on AI strategy, I'm a member of the [Data Science and AI Institute](https://ai.jhu.edu/), and I sit on the Johns Hopkins Medicine workgroup deploying OpenEvidence. I founded the department's AI and Surgery Interest Group and write its weekly newsletter, [The Local Minimum](../). I also build open-source Claude tools now used across the department; they work from placeholders, so no patient information reaches the model.
 
